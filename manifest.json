@@ -1,7 +1,8 @@
 {
-  "name": "Hoşgeldin",
-  "short_name": "Hoşgeldin",
+  "name": "Hosgeldin",
+  "short_name": "Hosgeldin",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f2f4f8",
   "theme_color": "#1a73e8",
